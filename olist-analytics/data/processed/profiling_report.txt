@@ -1,0 +1,154 @@
+# Data Profiling Report
+## Generated on: 2026-06-12 09:56
+## Dataset: olist-analytics/data/raw/olist_sellers_dataset.csv
+
+## Table: olist_sellers_dataset
+
+Total rows: 3095
+
+| Column                      | Unique | Non-unique | Nulls | Masked nulls |
+| --------------------------- | ------ | ---------- | ----- | ------------ |
+| seller_id                   | 3095   | 0          | 0     | 0            |
+| geolocation_zip_code_prefix | 1709   | 1386       | 0     | 0            |
+| seller_city                 | 342    | 2753       | 0     | 0            |
+| seller_state                | 5      | 3090       | 0     | 0            |
+# Data Profiling Report
+## Generated on: 2026-06-12 09:56
+## Dataset: olist-analytics/data/raw/product_category_name_translation.csv
+
+## Table: product_category_name_translation
+
+Total rows: 71
+
+| Column                        | Unique | Non-unique | Nulls | Masked nulls |
+| ----------------------------- | ------ | ---------- | ----- | ------------ |
+| product_category_name         | 71     | 0          | 0     | 0            |
+| product_category_name_english | 71     | 0          | 0     | 0            |
+# Data Profiling Report
+## Generated on: 2026-06-12 09:56
+## Dataset: olist-analytics/data/raw/olist_orders_dataset.csv
+
+## Table: olist_orders_dataset
+
+Total rows: 99441
+
+| Column                        | Unique | Non-unique | Nulls | Masked nulls |
+| ----------------------------- | ------ | ---------- | ----- | ------------ |
+| order_id                      | 99441  | 0          | 0     | 0            |
+| customer_id                   | 99439  | 2          | 0     | 0            |
+| order_status                  | 0      | 99441      | 0     | 0            |
+| order_purchase_timestamp      | 98319  | 1122       | 0     | 0            |
+| order_approved_at             | 83688  | 15593      | 160   | 0            |
+| order_delivered_carrier_date  | 70926  | 26732      | 1783  | 0            |
+| order_delivered_customer_date | 94860  | 1616       | 2965  | 0            |
+| order_estimated_delivery_date | 21     | 99420      | 0     | 0            |
+# Data Profiling Report
+## Generated on: 2026-06-12 09:56
+## Dataset: olist-analytics/data/raw/olist_order_items_dataset.csv
+
+## Table: olist_order_items_dataset
+
+Total rows: 112650
+
+| Column              | Unique | Non-unique | Nulls | Masked nulls |
+| ------------------- | ------ | ---------- | ----- | ------------ |
+| order_id            | 88863  | 23787      | 0     | 0            |
+| order_item_id       | 1      | 112649     | 0     | 0            |
+| product_id          | 18117  | 94533      | 0     | 0            |
+| seller_id           | 509    | 112141     | 0     | 0            |
+| shipping_limit_date | 79836  | 32814      | 0     | 0            |
+| price               | 2342   | 110308     | 0     | 0            |
+| freight_value       | 2075   | 110575     | 0     | 0            |
+# Data Profiling Report
+## Generated on: 2026-06-12 09:56
+## Dataset: olist-analytics/data/raw/olist_customers_dataset.csv
+
+## Table: olist_customers_dataset
+
+Total rows: 99441
+
+| Column                      | Unique | Non-unique | Nulls | Masked nulls |
+| --------------------------- | ------ | ---------- | ----- | ------------ |
+| customer_id                 | 99441  | 0          | 0     | 0            |
+| customer_unique_id          | 93099  | 6342       | 0     | 0            |
+| geolocation_zip_code_prefix | 3012   | 96429      | 0     | 0            |
+| customer_city               | 1144   | 98297      | 0     | 0            |
+| customer_state              | 0      | 99441      | 0     | 0            |
+# Data Profiling Report
+## Generated on: 2026-06-12 09:56
+## Dataset: olist-analytics/data/raw/olist_geolocation_dataset.csv
+
+## Table: olist_geolocation_dataset
+
+Total rows: 1000163
+
+| Column                      | Unique | Non-unique | Nulls | Masked nulls |
+| --------------------------- | ------ | ---------- | ----- | ------------ |
+| geolocation_zip_code_prefix | 1043   | 999120     | 0     | 0            |
+| geolocation_lat             | 584669 | 415494     | 0     | 0            |
+| geolocation_lng             | 585028 | 415135     | 0     | 0            |
+| geolocation_city            | 823    | 999340     | 0     | 0            |
+| geolocation_state           | 0      | 1000163    | 0     | 0            |
+# Data Profiling Report
+## Generated on: 2026-06-12 09:56
+## Dataset: olist-analytics/data/raw/olist_order_payments_dataset.csv
+
+## Table: olist_order_payments_dataset
+
+Total rows: 103886
+
+| Column               | Unique | Non-unique | Nulls | Masked nulls |
+| -------------------- | ------ | ---------- | ----- | ------------ |
+| order_id             | 96479  | 7407       | 0     | 0            |
+| payment_sequential   | 3      | 103883     | 0     | 0            |
+| payment_type         | 0      | 103886     | 0     | 0            |
+| payment_installments | 2      | 103884     | 0     | 0            |
+| payment_value        | 13099  | 90787      | 0     | 0            |
+# Data Profiling Report
+## Generated on: 2026-06-12 09:56
+## Dataset: olist-analytics/data/raw/olist_order_reviews_dataset.csv
+
+## Table: olist_order_reviews_dataset
+
+Total rows: 99224
+
+| Column                  | Unique | Non-unique | Nulls | Masked nulls |
+| ----------------------- | ------ | ---------- | ----- | ------------ |
+| review_id               | 97621  | 1603       | 0     | 0            |
+| order_id                | 98126  | 1098       | 0     | 0            |
+| review_score            | 0      | 99224      | 0     | 0            |
+| review_comment_title    | 3762   | 7803       | 87656 | 3            |
+| review_comment_message  | 34974  | 5971       | 58247 | 32           |
+| review_creation_date    | 29     | 99195      | 0     | 0            |
+| review_answer_timestamp | 97303  | 1921       | 0     | 0            |
+# Data Profiling Report
+## Generated on: 2026-06-12 09:56
+## Dataset: olist-analytics/data/raw/olist_products_dataset.csv
+
+## Table: olist_products_dataset
+
+Total rows: 32951
+
+| Column                     | Unique | Non-unique | Nulls | Masked nulls |
+| -------------------------- | ------ | ---------- | ----- | ------------ |
+| product_id                 | 32951  | 0          | 0     | 0            |
+| product_category_name      | 1      | 32340      | 610   | 0            |
+| product_name_lenght        | 7      | 32334      | 610   | 0            |
+| product_description_lenght | 669    | 31672      | 610   | 0            |
+| product_photos_qty         | 2      | 32339      | 610   | 0            |
+| product_weight_g           | 1035   | 31914      | 2     | 0            |
+| product_length_cm          | 1      | 32948      | 2     | 0            |
+| product_height_cm          | 3      | 32946      | 2     | 0            |
+| product_width_cm           | 9      | 32940      | 2     | 0            |
+
+## Relationships
+
+olist_customers_dataset <-> olist_orders_dataset (customer_id) / olist_geolocation_dataset (geolocation_zip_code_prefix)
+olist_geolocation_dataset <-> olist_customers_dataset (geolocation_zip_code_prefix) / olist_sellers_dataset (geolocation_zip_code_prefix)
+olist_order_items_dataset <-> olist_orders_dataset (order_id) / olist_products_dataset (product_id) / olist_sellers_dataset (seller_id)
+olist_order_payments_dataset <-> olist_orders_dataset (order_id)
+olist_order_reviews_dataset <-> olist_orders_dataset (order_id)
+olist_orders_dataset <-> olist_customers_dataset (customer_id) / olist_order_items_dataset (order_id) / olist_order_payments_dataset (order_id) / olist_order_reviews_dataset (order_id)
+olist_products_dataset <-> product_category_name_translation (product_category_name) / olist_order_items_dataset (product_id)
+olist_sellers_dataset <-> olist_geolocation_dataset (geolocation_zip_code_prefix) / olist_order_items_dataset (seller_id)
+product_category_name_translation <-> olist_products_dataset (product_category_name)
