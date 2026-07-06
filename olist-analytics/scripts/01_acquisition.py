@@ -37,7 +37,7 @@ for fname in EXPECTED_FILES:
 
 print()
 if all_good:
-    print("All files present. Run 02_exploration.py to start exploring.")
+    print("All files present. Open the notebooks/ folder to start the analysis.")
 else:
     print("Download the dataset from Kaggle and unzip into data/raw/")
     print("https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce")
